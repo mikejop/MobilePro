@@ -1,0 +1,5 @@
+{
+  "name": "MobilePro v0.1",
+  "description": "A premium, mobile-first learning tool for filmmakers featuring light simulation, frame rate comparison, and color grading labs. Secured with a gatekeeper login.",
+  "requestFramePermissions": []
+}
